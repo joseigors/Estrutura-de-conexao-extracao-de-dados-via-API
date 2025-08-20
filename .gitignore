@@ -1,0 +1,17 @@
+# Ignora ambientes virtuais
+env/
+venv/
+
+# Ignora arquivos de configuração sensíveis
+config.py
+*.env
+
+# Ignora arquivos de saída
+*.xlsx
+*.csv
+
+# Ignora arquivos temporários e do sistema
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
